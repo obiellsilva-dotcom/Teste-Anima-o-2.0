@@ -1,0 +1,29 @@
+{
+  "nome": "menino",
+  "modo": "2d-svg",
+  "versao": 1,
+  "expressoes": [
+    "neutro",
+    "feliz",
+    "espanto",
+    "medo",
+    "cansado",
+    "rindo"
+  ],
+  "poses": [
+    "em_pe",
+    "andando",
+    "sentado",
+    "comemorando",
+    "carregado"
+  ],
+  "cores": {
+    "camisa": "#d9431a",
+    "numero": "#ffffff",
+    "emblema": "#e3d5b3",
+    "short": "#1a1e27",
+    "meia": "#e3d5b3",
+    "tenis": "#3e2a20",
+    "cabelo": "#2a1c17"
+  }
+}

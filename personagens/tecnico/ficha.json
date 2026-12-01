@@ -1,0 +1,28 @@
+{
+  "nome": "tecnico",
+  "modo": "2d-svg",
+  "versao": 1,
+  "expressoes": [
+    "neutro",
+    "feliz",
+    "medo",
+    "cansado",
+    "determinado",
+    "meditando"
+  ],
+  "poses": [
+    "em_pe",
+    "andando",
+    "sentado",
+    "acenando",
+    "apontando"
+  ],
+  "cores": {
+    "pele": "#d8975f",
+    "cabelo": "#2a1c17",
+    "camisa": "#3f5d7d",
+    "short": "#1a1e27",
+    "tenis": "#3e2a20",
+    "apito": "#d9a53a"
+  }
+}

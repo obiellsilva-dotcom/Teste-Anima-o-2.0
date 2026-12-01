@@ -1,0 +1,26 @@
+{
+  "nome": "mergulhador",
+  "modo": "2d-svg",
+  "versao": 1,
+  "expressoes": [
+    "neutro",
+    "determinado",
+    "cansado",
+    "espanto"
+  ],
+  "poses": [
+    "em_pe",
+    "nadando",
+    "carregando",
+    "apontando"
+  ],
+  "cores": {
+    "roupa": "#2c323e",
+    "detalhe": "#1a1e27",
+    "cilindro": "#9aa1ae",
+    "capacete": "#9aa1ae",
+    "lampada": "#ffe08a",
+    "mascara": "#5a606d",
+    "pele": "#f1c493"
+  }
+}
