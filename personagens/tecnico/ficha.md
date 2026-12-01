@@ -1,4 +1,4 @@
-# Ficha oficial — tecnico (v1 — aguardando aprovação)
+# Ficha oficial — tecnico (v1 — aprovada)
 
 > Personagem **2D em SVG** (para o short de arquivo único da série "caverna").
 > Modelo: `tecnico.js` (única fonte). Ficha gerada por `node motor/gerar_ficha2d.js tecnico`.

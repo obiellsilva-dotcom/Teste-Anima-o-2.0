@@ -41,3 +41,12 @@
   topo da cabeça. Braços retos para cima levam as mãos a ~3,9 C, logo acima da cabeça.
 - Câmera ao lado da rua em x>8 cai dentro das casas/árvores; usar câmeras dentro da faixa da rua.
 - Legenda com `|` no texto força a quebra dos blocos (o automático às vezes gera 4 palavras).
+
+## Série "caverna" — short.html de arquivo único (2D/SVG)
+- Para respeitar "arquivo único" e "personagem só da ficha": cada peça fica na sua pasta e
+  `node roteiros/caverna/montar.js` cola tudo em `prontos/caverna/short.html`.
+- Toon de 3 faixas em SVG = linearGradient com paradas duras (luz / base / sombra).
+- Poses com `giro: -90` (nadando) deixam a cabeça para a ESQUERDA; quem nada para a direita usa `espelhar: true`.
+- Câmera com paralaxe: para centralizar um ponto P de uma camada com fator k, cam.x = (P.x - 540) / k.
+- Legenda Arial Black maiúscula ≈ 0,74 em por letra: blocos de até ~13 letras cabem em 900 px a 88 px.
+- Conferência: `node previas/caverna/conferir.js [t1,t2,...]` (erros, legendas no palco, quadros de amostra).

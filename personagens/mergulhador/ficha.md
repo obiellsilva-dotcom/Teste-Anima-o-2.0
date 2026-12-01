@@ -1,4 +1,4 @@
-# Ficha oficial — mergulhador (v1 — aguardando aprovação)
+# Ficha oficial — mergulhador (v1 — aprovada)
 
 > Personagem **2D em SVG** (para o short de arquivo único da série "caverna").
 > Modelo: `mergulhador.js` (única fonte). Ficha gerada por `node motor/gerar_ficha2d.js mergulhador`.

@@ -21,6 +21,7 @@ vídeo, voz e legenda. Roteiros em JavaScript, motor em `motor/`, comando `rende
 ## Personagens aprovados
 
 - `senhor` — O Senhor, personagem principal (ficha v1 aprovada; v2 com `erguendo` e `puxando` aguardando aprovação).
+- `tecnico`, `menino`, `mergulhador` — elenco 2D (SVG) da série "caverna" (fichas v1 aprovadas; gerar com `node motor/gerar_ficha2d.js <nome>`).
 
 ## Comandos
 
